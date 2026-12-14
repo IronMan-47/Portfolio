@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="dark scroll-smooth">
+<html lang="en" class="light scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,7 +9,7 @@
       content="Portfolio of Adit Prasad, B.Tech Computer Science undergraduate at VIT Bhopal (9.2/10 CGPA) building local-first AI systems (N.O.V.A v2.0), FastAPI backends, RAG pipelines, and PyTorch computer vision workflows."
     />
     <meta name="author" content="Adit Prasad" />
-    <meta name="theme-color" content="#060608" />
+    <meta name="theme-color" content="#F4F4F5" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -40,7 +40,7 @@
       (function () {
         try {
           var saved = localStorage.getItem('portfolio-theme');
-          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'light';
           var root = document.documentElement;
           root.classList.remove('light', 'dark');
           root.classList.add(theme);

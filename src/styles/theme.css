@@ -7,7 +7,6 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-:root,
 html.dark {
   --bg-base: #060608;
   --bg-elevated: #09090C;
@@ -36,6 +35,7 @@ html.dark {
   --modal-backdrop: rgba(0, 0, 0, 0.84);
 }
 
+:root,
 html.light {
   --bg-base: #F4F4F5;
   --bg-elevated: #FFFFFF;

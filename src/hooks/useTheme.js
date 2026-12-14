@@ -4,10 +4,10 @@ const STORAGE_KEY = 'portfolio-theme';
 
 function getInitialTheme() {
   if (typeof document !== 'undefined') {
-    if (document.documentElement.classList.contains('light')) return 'light';
     if (document.documentElement.classList.contains('dark')) return 'dark';
+    if (document.documentElement.classList.contains('light')) return 'light';
   }
-  return 'dark';
+  return 'light';
 }
 
 export function useTheme() {
