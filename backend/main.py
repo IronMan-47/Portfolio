@@ -6,24 +6,45 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
-from .data.portfolio_data import (
-    ACHIEVEMENTS,
-    EXPLORING_TOPICS,
-    FEATURED_PROJECTS,
-    PROFILE,
-    SKILL_GROUPS,
-)
-from .schemas import (
-    AchievementSchema,
-    HealthResponse,
-    PortfolioResponse,
-    ProjectSchema,
-    SkillGroupSchema,
-)
+try:
+    from .data.portfolio_data import (
+        ACHIEVEMENTS,
+        EXPLORING_TOPICS,
+        FEATURED_PROJECTS,
+        PROFILE,
+        SKILL_GROUPS,
+    )
+    from .schemas import (
+        AchievementSchema,
+        HealthResponse,
+        PortfolioResponse,
+        ProjectSchema,
+        SkillGroupSchema,
+    )
+except ImportError:
+    from data.portfolio_data import (
+        ACHIEVEMENTS,
+        EXPLORING_TOPICS,
+        FEATURED_PROJECTS,
+        PROFILE,
+        SKILL_GROUPS,
+    )
+    from schemas import (
+        AchievementSchema,
+        HealthResponse,
+        PortfolioResponse,
+        ProjectSchema,
+        SkillGroupSchema,
+    )
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+BACKEND_DIR = Path(__file__).resolve().parent
+BASE_DIR = BACKEND_DIR.parent
 PUBLIC_DIR = BASE_DIR / "public"
 DIST_DIR = BASE_DIR / "dist"
+RESUME_CANDIDATES = (
+    BACKEND_DIR / "static" / "Adit_Prasad_Resume.pdf",
+    PUBLIC_DIR / "Adit_Prasad_Resume.pdf",
+)
 
 app = FastAPI(
     title="Adit Prasad Portfolio API",
@@ -34,6 +55,8 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
+        "http://127.0.0.1:3000",
+        "http://localhost:3000",
         "http://127.0.0.1:5173",
         "http://localhost:5173",
         "http://127.0.0.1:4173",
@@ -114,8 +137,8 @@ def list_achievements() -> list[dict]:
 @app.get("/api/resume", tags=["Resume"])
 def download_resume() -> FileResponse:
     """Serve the verified resume PDF."""
-    resume_path = PUBLIC_DIR / "Adit_Prasad_Resume.pdf"
-    if not resume_path.is_file():
+    resume_path = next((candidate for candidate in RESUME_CANDIDATES if candidate.is_file()), None)
+    if not resume_path:
         raise HTTPException(status_code=404, detail="Resume PDF not found.")
     return FileResponse(
         path=resume_path,
