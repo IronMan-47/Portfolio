@@ -1,0 +1,1 @@
+"""Portfolio structured data module."""

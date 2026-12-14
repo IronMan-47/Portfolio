@@ -1,0 +1,671 @@
+"""Verified portfolio data served by the FastAPI backend."""
+
+PROFILE = {
+    "name": "Adit Prasad",
+    "monogram": "AP",
+    "greeting": "Hello, I'm Adit Prasad.",
+    "headline": "Building Intelligent Systems. Engineering Practical Solutions.",
+    "identity": "AI/ML Engineer · Backend Developer · B.Tech CSE (VIT Bhopal '29)",
+    "status": "Open to SWE, AI/ML & Backend Internships",
+    "location": "VIT Bhopal · 9.2/10 CGPA",
+    "introduction": (
+        "B.Tech Computer Science undergraduate at VIT Bhopal (9.2/10 CGPA) building end-to-end "
+        "AI-enabled software: bounded multi-agent desktop orchestration (N.O.V.A v2.0), FastAPI "
+        "backends, ChromaDB + Gemini RAG pipelines, and PyTorch computer vision workflows."
+    ),
+    "heroSnapshot": [
+        {
+            "label": "Core Focus",
+            "value": "AI Systems · FastAPI Backends · Local LLMs · Computer Vision",
+        },
+        {
+            "label": "Proven Stack",
+            "value": "Python · JavaScript · React · FastAPI · PyTorch · Ollama",
+        },
+        {
+            "label": "Track Record",
+            "value": "N.O.V.A v2.0 Released · IEEE 2nd Place · Smart VIT Finalist",
+        },
+    ],
+    "about": {
+        "paragraphs": [
+            (
+                "I build AI-enabled software where model inference sits inside reliable system "
+                "boundaries—explicit API/IPC contracts, deterministic state management, retrieval "
+                "grounding, and user-controlled permission gates."
+            ),
+            (
+                "Across a local-first Windows AI assistant, a human-in-the-loop collaborative "
+                "canvas, a RAG preventive-health engine, and PyTorch vision pipelines, I validate "
+                "behavior with automated tests, ablation studies, and transparent scope boundaries."
+            ),
+        ],
+        "approach": [
+            {
+                "label": "Systems First",
+                "detail": "Decoupled processes, explicit API/IPC schemas, and fail-closed permission boundaries.",
+            },
+            {
+                "label": "Grounded AI",
+                "detail": "Loopback Ollama inference, ChromaDB distance gating, and pre/post safety checks.",
+            },
+            {
+                "label": "Honest Evaluation",
+                "detail": "Controlled target-leakage ablations and transparent separation of shipped vs. planned scope.",
+            },
+        ],
+    },
+    "education": {
+        "institution": "VIT Bhopal University",
+        "degree": "B.Tech — Computer Science and Engineering (Core)",
+        "period": "2025 – 2029",
+        "cgpa": "9.2 / 10",
+        "coursework": [
+            "Data Structures & Algorithms",
+            "Database Management Systems",
+            "Object-Oriented Programming",
+            "Operating Systems",
+            "Computer Networks",
+            "Machine Learning",
+            "Applied Linear Algebra",
+            "Cloud Computing",
+        ],
+    },
+    "certifications": [
+        {"title": "Python (Basic) Certification", "issuer": "HackerRank"},
+        {
+            "title": "International Workshop on Quantum Computing",
+            "issuer": "VIT Bhopal · IBM Qiskit",
+        },
+    ],
+    "links": {
+        "email": "aditprasad04@gmail.com",
+        "github": "https://github.com/IronMan-47",
+        "linkedin": "https://www.linkedin.com/in/aadit-prasad-45525530a/",
+        "leetcode": "https://leetcode.com/u/Adit_Prasad/",
+        "codeforces": "https://codeforces.com/profile/aditprasad04",
+        "resume": "/Adit_Prasad_Resume.pdf",
+    },
+    "contactHeadline": "Have an interesting opportunity or idea? Let's connect.",
+}
+
+EXPLORING_TOPICS = [
+    {
+        "title": "AI Systems Engineering",
+        "focus": "Reliability & Evaluation",
+        "description": "Bounded execution loops, schema-validated tool calls, and failure-resilient inference pipelines.",
+    },
+    {
+        "title": "Multi-Agent Architectures",
+        "focus": "Safety & Routing",
+        "description": "Separating planning, specialist perception, and response synthesis under strict permission gates.",
+    },
+    {
+        "title": "Backend Engineering",
+        "focus": "APIs & Data Integrity",
+        "description": "FastAPI services, authentication flows, relational schemas, and deterministic state engines.",
+    },
+    {
+        "title": "Local LLM Applications",
+        "focus": "On-Device Privacy",
+        "description": "Quantized chat, vision, and voice models running locally via Ollama, faster-whisper, and Piper TTS.",
+    },
+    {
+        "title": "Computer Vision",
+        "focus": "Dense Prediction",
+        "description": "Training and evaluating PyTorch pixel-wise segmentation models with class-wise and mean IoU workflows.",
+    },
+]
+
+SKILL_GROUPS = [
+    {
+        "id": "programming",
+        "title": "Programming Languages",
+        "shortLabel": "Languages",
+        "proficiencyNote": "Core languages used across systems orchestration, FastAPI backends, ML pipelines, and DSA.",
+        "evidence": "N.O.V.A v2.0 · JARVIS · HealthBridge AI · Desert Segmentation · DSA",
+        "skills": [
+            {
+                "name": "Python",
+                "tier": "verified",
+                "usedIn": "N.O.V.A isolated speech worker, JARVIS FastAPI agent core, HealthBridge RAG pipeline, Desert Segmentation, and Financial ML.",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "TypeScript",
+                "tier": "verified",
+                "usedIn": "N.O.V.A MasterOrchestrator & IPC boundaries, plus JARVIS WorkspaceModel, VersionGraph, and Vitest domain suite.",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "JavaScript",
+                "tier": "verified",
+                "usedIn": "Frontend applications including this React JS portfolio, HealthBridge AI (SVH-The-Mavericks), and web interfaces.",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "C++",
+                "tier": "verified",
+                "usedIn": "Data Structures & Algorithms coursework, OOP, and competitive problem solving.",
+                "projectLink": None,
+            },
+            {
+                "name": "C",
+                "tier": "verified",
+                "usedIn": "Systems programming fundamentals, memory layout, and algorithmic problem sets.",
+                "projectLink": None,
+            },
+            {
+                "name": "Java",
+                "tier": "verified",
+                "usedIn": "Object-Oriented Programming and core CSE coursework at VIT Bhopal.",
+                "projectLink": None,
+            },
+        ],
+    },
+    {
+        "id": "backend",
+        "title": "Backend Development",
+        "shortLabel": "Backend",
+        "proficiencyNote": "Service APIs, strict schema validation, auth boundaries, and multi-process desktop IPC.",
+        "evidence": "JARVIS (FastAPI + Pydantic) · N.O.V.A v2.0 (IPC & DPAPI) · HealthBridge AI",
+        "skills": [
+            {
+                "name": "FastAPI",
+                "tier": "verified",
+                "usedIn": "JARVIS Python Agent Core HTTP daemon (/health, /agent/perceive, /agent/plan) and this portfolio Python API.",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "REST APIs",
+                "tier": "verified",
+                "usedIn": "Service endpoints connecting frontend workspaces, RAG engines, and local inference runtimes.",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "Pydantic",
+                "tier": "verified",
+                "usedIn": "Strict request/response and structured patch schema validation inside JARVIS and FastAPI.",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "Authentication & Authorization",
+                "tier": "verified",
+                "usedIn": "DPAPI credential vaulting, single-use ApprovalTokens (JARVIS), and single-use capture tokens (N.O.V.A).",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "Electron ContextBridge IPC",
+                "tier": "verified",
+                "usedIn": "Sandboxed renderer-to-main IPC validation boundaries in N.O.V.A v2.0 and JARVIS.",
+                "projectLink": "#projects",
+            },
+        ],
+    },
+    {
+        "id": "ai-ml",
+        "title": "AI / Machine Learning",
+        "shortLabel": "AI / ML",
+        "proficiencyNote": "Local LLM orchestration, distance-gated RAG, PyTorch segmentation, and foundational CV familiarity.",
+        "evidence": "N.O.V.A v2.0 · HealthBridge AI · Desert Segmentation · Financial ML",
+        "skills": [
+            {
+                "name": "PyTorch",
+                "tier": "verified",
+                "usedIn": "Custom Dataset, training/validation loops, and class-wise/mean IoU evaluation for Desert Semantic Segmentation.",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "Scikit-learn",
+                "tier": "verified",
+                "usedIn": "Dual DecisionTreeClassifier ablation studying data leakage (~98% vs. ~51%) across 32,424 records.",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "RAG Pipelines",
+                "tier": "verified",
+                "usedIn": "HealthBridge AI retrieval pipeline grounding preventive health answers strictly in verified records.",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "Ollama (Qwen3.5 4B / VL 8B)",
+                "tier": "verified",
+                "usedIn": "Loopback local chat and vision inference inside N.O.V.A v2.0 on 127.0.0.1:11434.",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "Gemini API",
+                "tier": "verified",
+                "usedIn": "gemini-embedding-001 vector indexing and safety-constrained response formatting in HealthBridge AI.",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "Semantic Segmentation",
+                "tier": "verified",
+                "usedIn": "Pixel-wise terrain classification workflow across ~2,857 synthetic desert frames (540×960).",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "NLP & Prompt Guardrails",
+                "tier": "verified",
+                "usedIn": "Intent classification, Unicode script detection, pre/post medical safety checks, and untrusted-data tagging.",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "OpenCV",
+                "tier": "familiar",
+                "usedIn": "Image preprocessing and mask inspection in Desert Semantic Segmentation (working familiarity).",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "TensorFlow",
+                "tier": "familiar",
+                "usedIn": "Foundational deep learning coursework and experimentation (working familiarity).",
+                "projectLink": None,
+            },
+            {
+                "name": "DeepFace",
+                "tier": "familiar",
+                "usedIn": "Applied computer-vision experimentation in facial emotion/attribute prototyping (working familiarity).",
+                "projectLink": None,
+            },
+        ],
+    },
+    {
+        "id": "databases-data",
+        "title": "Databases & Data Processing",
+        "shortLabel": "Data & DB",
+        "proficiencyNote": "Vector similarity retrieval, relational SQL schemas, and tabular feature engineering.",
+        "evidence": "HealthBridge AI (ChromaDB) · Financial ML (32,424 rows) · DBMS Coursework",
+        "skills": [
+            {
+                "name": "ChromaDB",
+                "tier": "verified",
+                "usedIn": "Persistent vector store querying healthbridge_knowledge with a 0.70 distance gate in HealthBridge AI.",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "MySQL",
+                "tier": "verified",
+                "usedIn": "Relational schema design, joins, and query optimization in DBMS projects and coursework.",
+                "projectLink": None,
+            },
+            {
+                "name": "SQL",
+                "tier": "verified",
+                "usedIn": "Structured querying, constraints, and relational modeling across backend exercises.",
+                "projectLink": None,
+            },
+            {
+                "name": "Pandas",
+                "tier": "verified",
+                "usedIn": "EDA, imputation, encoding, and ratio engineering on 32,424 synthetic financial records.",
+                "projectLink": "#projects",
+            },
+            {
+                "name": "NumPy",
+                "tier": "verified",
+                "usedIn": "Array preprocessing, IoU computation, and numerical pipelines in CV and ML builds.",
+                "projectLink": "#projects",
+            },
+        ],
+    },
+    {
+        "id": "tools-platforms",
+        "title": "Developer Tools & Platforms",
+        "shortLabel": "Tools",
+        "proficiencyNote": "Version control, Linux workflows, containers, media processing, and AI-assisted development.",
+        "evidence": "Used across N.O.V.A packaging, Vitest/Pytest suites, and daily engineering",
+        "skills": [
+            {
+                "name": "Git & GitHub",
+                "tier": "verified",
+                "usedIn": "Branching, release tagging, and multi-contributor hackathon collaboration across public repositories.",
+                "projectLink": None,
+            },
+            {
+                "name": "Linux",
+                "tier": "verified",
+                "usedIn": "CLI tooling, environment management, and OS/networking coursework.",
+                "projectLink": None,
+            },
+            {
+                "name": "Docker",
+                "tier": "verified",
+                "usedIn": "Containerizing backend services and maintaining reproducible development environments.",
+                "projectLink": None,
+            },
+            {
+                "name": "VS Code & PyCharm",
+                "tier": "verified",
+                "usedIn": "Primary IDEs for React/Electron systems and Python ML/FastAPI debugging.",
+                "projectLink": None,
+            },
+            {
+                "name": "FFmpeg",
+                "tier": "verified",
+                "usedIn": "Audio stream handling and local voice runtime tooling.",
+                "projectLink": None,
+            },
+            {
+                "name": "Google Antigravity Workflows",
+                "tier": "verified",
+                "usedIn": "Extensive hands-on AI-assisted implementation, testing, and iteration with full code and architecture ownership.",
+                "projectLink": None,
+            },
+        ],
+    },
+]
+
+FEATURED_PROJECTS = [
+    {
+        "id": "nova",
+        "title": "N.O.V.A — Neural Orchestration and Virtual Assistant",
+        "shortTitle": "N.O.V.A v2.0",
+        "tagline": "Local-first Windows AI assistant running Qwen3.5 4B (chat) and Qwen3-VL 8B (vision) over Ollama with a 5-layer multi-agent architecture.",
+        "category": "Local-First AI System · Desktop Engineering",
+        "priority": "flagship",
+        "statusBadge": "v2.0 Released",
+        "achievementBadge": None,
+        "team": None,
+        "technologies": [
+            "Electron",
+            "React",
+            "Three.js",
+            "Python",
+            "Ollama",
+            "TypeScript",
+            "faster-whisper",
+            "Piper TTS",
+        ],
+        "problem": "Desktop AI assistants typically stream user context to cloud APIs, run unverified background screen capture, or execute unconstrained OS actions without clear failure boundaries.",
+        "objective": "Build and ship a privacy-first Windows desktop assistant executing local chat, screen vision, speech I/O, and OS control under strict loopback inference and fail-closed safety guarantees.",
+        "architecture": [
+            "Five-layer decoupled stack: Presentation & 3D Surface (Electron sandbox, React 19, Three.js GLB orbital core) -> Orchestration & Planning Engine -> Domain Specialists & Permission Gates -> Local Intelligence & Speech Runtime -> Security & Credential Boundary.",
+            "Strict loopback Ollama boundary (127.0.0.1:11434) routing reasoning to Qwen3.5 4B and user-authorized visual analysis to Qwen3-VL 8B.",
+            "Isolated Python 3.11+ JSON-stdio speech worker running faster-whisper (INT8 STT) and Piper TTS outside the Electron UI thread.",
+        ],
+        "implementation": [
+            "Designed MasterOrchestrator coordinating IntentClassifier, TaskPlanner, SequentialPlanExecutor, and ResponseSynthesizer across Vision, DesktopContext, and Research specialist agents.",
+            "Implemented request-scoped cancellation via AbortController so long-running local CPU/vision tasks abort cleanly without orphan state.",
+            "Built user-authorized screen perception (ephemeral single-use captureId tokens, Windows WinRT OCR, UI Automation), confirmation-gated app launch/close (WM_CLOSE only), and Windows DPAPI safeStorage credential encryption.",
+        ],
+        "challenges": [
+            "Preventing local CPU/vision latency (often 120–230s on CPU for 8B vision models) from freezing the desktop UI or leaving stale async completions.",
+            "Ensuring screen perception and Windows application termination could never trigger silently or terminate unintended processes.",
+        ],
+        "decisions": [
+            "Bounded TaskPlanner to 1–4 sequential steps and kept unconstrained code-execution automation disabled in v2.0 releases for deterministic, predictable behavior.",
+            "Isolated faster-whisper and Piper TTS into a dedicated Python stdio subprocess and enforced exact executable path verification on app actions.",
+        ],
+        "results": "Released v2.0.0 with Windows NSIS & Portable installers, automated Vitest verification suite, and a live Next.js distribution & documentation portal.",
+        "implementedVsPlanned": None,
+        "repoUrl": "https://github.com/IronMan-47/NOVA",
+        "repoNote": None,
+        "liveUrl": "https://nova-one-bay.vercel.app/",
+        "liveLabel": "Live Website & Portal",
+        "visualType": "nova-gallery",
+        "screenshots": [
+            {
+                "src": "/images/nova/05-assistant-gold-reactor.jpg",
+                "alt": "N.O.V.A v2.0 main desktop workspace showing the Three.js 3D orbital core and local Qwen3.5 4B chat interface",
+                "caption": "Fullscreen Assistant Workspace & Three.js Orbital Core (Qwen3.5 4B)",
+            },
+            {
+                "src": "/images/nova/04-system-diagnostics-health.jpg",
+                "alt": "N.O.V.A System Diagnostics panel showing Ollama loopback connection, voice pipeline, desktop app index, and DPAPI vault",
+                "caption": "Live System Diagnostics — Ollama, Voice Worker, MCP & DPAPI Vault",
+            },
+            {
+                "src": "/images/nova/03-theme-settings-gold-reactor.jpg",
+                "alt": "N.O.V.A Settings view showing theme selection and 3D orb cursor reactivity modes",
+                "caption": "Desktop Settings & 3D Orbital Core Reactivity Controls",
+            },
+            {
+                "src": "/images/nova/08-compact-assistant-window.jpg",
+                "alt": "N.O.V.A compact split-mode assistant window on Windows",
+                "caption": "Compact Split Mode & Quick Action Workspace",
+            },
+        ],
+        "metricsHighlights": [
+            {"label": "Architecture", "value": "5 Layers"},
+            {"label": "Plan Bound", "value": "1–4 Steps"},
+            {"label": "Local Models", "value": "Qwen3.5 4B / VL 8B"},
+            {"label": "Release", "value": "v2.0.0"},
+        ],
+    },
+    {
+        "id": "jarvis",
+        "title": "JARVIS — The Living Canvas",
+        "shortTitle": "JARVIS — The Living Canvas",
+        "tagline": "Workspace-aware AI collaborator that renders suggestions as inspectable patches on a visual canvas with version branching, rollback, and human-in-the-loop approval.",
+        "category": "Human-AI Collaboration · Safety Architecture",
+        "priority": "high",
+        "statusBadge": "IEEE Hackathon 2026",
+        "achievementBadge": "2nd Place — UI/UX Track",
+        "team": "Team Syntax Syndicate",
+        "technologies": ["Electron", "TypeScript", "Python", "FastAPI", "Pydantic", "Vitest", "Pytest"],
+        "problem": "Chat-based AI assistants force manual copy-pasting onto visual workspaces, while autonomous agents risk silently overwriting user edits without recoverability.",
+        "objective": "Create a safety-first desktop AI layer ('AI proposes, the human decides, the system verifies') where suggestions appear as reviewable structured patches rather than direct state mutations.",
+        "architecture": [
+            "Decoupled three-process design: Electron overlay shell -> TypeScript Domain Core (WorkspaceModel, ProposalValidator, ApprovalTokenManager, VersionGraph) -> Python FastAPI Agent Core.",
+            "Dual-boundary validation using Pydantic schemas in Python and typed validators in TypeScript, plus an explicit _untrusted_data_boundary tag on active window context.",
+        ],
+        "implementation": [
+            "Architected the core state-management foundation modeling all workspace mutations as structured patches with inverse operations and closed-loop post-execution verification.",
+            "Implemented the immutable Version Graph (DAG) with multi-branch management, deterministic state reconstruction, canonical SHA-256 hashing, and non-destructive rollback.",
+            "Built human-in-the-loop controls (Accept / Modify / Reject), single-use ApprovalTokens, stale-revision detection, and unit tests for state, safety, and accessibility.",
+        ],
+        "challenges": [
+            "Preventing stale proposals from corrupting newer manual user edits made while the LLM was generating suggestions.",
+            "Defending the reasoning layer against prompt injection embedded inside active third-party application titles or workspace content.",
+        ],
+        "decisions": [
+            "Bound every single-use ApprovalToken to the exact proposal ID and workspace revision, and appended non-destructive rollback nodes rather than deleting branch history.",
+            "Stripped execution primitives from Phase 8 planning steps and gated everything behind an emergency stop barrier (Ctrl+Shift+F12).",
+        ],
+        "results": "Awarded 2nd Place in the UI/UX Track at IEEE Hackathon 2026 (VIT Bhopal) with 80 passing unit tests (45 Vitest + 35 Pytest) verifying patch, version, and safety logic.",
+        "implementedVsPlanned": None,
+        "repoUrl": "https://github.com/IronMan-47/IEEE-Hackathon",
+        "repoNote": None,
+        "liveUrl": None,
+        "liveLabel": None,
+        "visualType": "jarvis-canvas",
+        "screenshots": None,
+        "metricsHighlights": [
+            {"label": "Award", "value": "2nd Place UI/UX"},
+            {"label": "Test Suite", "value": "80 Passing Tests"},
+            {"label": "Control Model", "value": "Human-in-the-Loop"},
+        ],
+    },
+    {
+        "id": "healthbridge",
+        "title": "HealthBridge AI — Preventive Healthcare Assistant",
+        "shortTitle": "HealthBridge AI",
+        "tagline": "RAG-powered preventive healthcare assistant grounding answers in verified medical information with pre/post safety guardrails for rural and semi-urban users.",
+        "category": "RAG Pipeline · Applied NLP & Safety",
+        "priority": "high",
+        "statusBadge": "Smart VIT Hackathon 2026",
+        "achievementBadge": "Grand Finale Finalist",
+        "team": "Team The Mavericks",
+        "technologies": ["Python", "RAG", "ChromaDB", "Gemini API", "Vector Retrieval", "Safety Guardrails"],
+        "problem": "General-purpose LLMs frequently hallucinate clinical details or generate unsafe diagnostic/prescriptive advice when used for preventive health awareness in underserved communities.",
+        "objective": "Engineer an AI/ML intelligence layer that retrieves strictly from verified disease and vaccination records, escalates emergencies immediately, and abstains whenever verified evidence is absent.",
+        "architecture": [
+            "Three-stage pipeline: Pre-check emergency & Unicode script detector -> ChromaDB vector retrieval via Gemini Embeddings (gemini-embedding-001) -> Grounded LLM response formatter & post-check safety filter.",
+            "Persistent ChromaDB collection (healthbridge_knowledge) filtering retrieved chunks by a strict semantic distance threshold (d <= 0.70).",
+        ],
+        "implementation": [
+            "Built the RAG retrieval module using Gemini embeddings and ChromaDB distance filtering so answers rely exclusively on verified health documents.",
+            "Implemented deterministic pre-check emergency pattern matching (breathing distress, chest pain, severe bleeding, unconsciousness) that short-circuits directly to urgent-care guidance.",
+            "Engineered post-check output validation blocking diagnostic or prescriptive phrasing and prototyped script detection & localized fallback messages.",
+        ],
+        "challenges": [
+            "Ensuring the model refuses to answer out-of-corpus medical questions rather than falling back on parametric LLM knowledge.",
+            "Maintaining consistent safety guardrails across English and prototype regional Indian script detectors under hackathon timelines.",
+        ],
+        "decisions": [
+            "Enforced an explicit distance threshold (d <= 0.70) that returns a verified-data abstention message whenever no retrieved chunk is sufficiently relevant.",
+            "Separated verified English RAG execution from prototype multi-script detection/fallback templates while keeping full five-language production support clearly scoped as planned.",
+        ],
+        "results": "Selected as a Grand Finale Finalist at Smart VIT Hackathon 2026 (MedTech track, Team The Mavericks) with a live deployed web prototype and modular RAG service.",
+        "implementedVsPlanned": {
+            "implemented": [
+                "English RAG retrieval & Gemini embedding pipeline with ChromaDB threshold filtering",
+                "Pre-check emergency triage & post-check non-diagnostic safety guardrails",
+                "Prototype Unicode script detection & localized fallback templates in the AI service",
+                "Deployed web interface prototype (Team The Mavericks)",
+            ],
+            "planned": [
+                "End-to-end validated five-language support (English, Hindi, Bengali, Odia, Telugu) across the full user journey",
+                "Expanded verified regional public-health document corpus",
+            ],
+        },
+        "repoUrl": "https://github.com/IronMan-47/Health-Bridge-AI-SVH",
+        "repoNote": None,
+        "liveUrl": "https://svh-the-mavericks.vercel.app/",
+        "liveLabel": "Live Web Prototype",
+        "visualType": "healthbridge-rag",
+        "screenshots": None,
+        "metricsHighlights": [
+            {"label": "Recognition", "value": "Grand Finalist"},
+            {"label": "Retrieval", "value": "ChromaDB + Gemini"},
+            {"label": "Languages", "value": "EN Core · 5 Planned"},
+        ],
+    },
+    {
+        "id": "desert-segmentation",
+        "title": "Desert Semantic Segmentation",
+        "shortTitle": "Desert Semantic Segmentation",
+        "tagline": "End-to-end PyTorch pixel-wise semantic segmentation pipeline on ~2,857 synthetic desert images (540×960) with class-wise and mean IoU evaluation.",
+        "category": "Computer Vision · Deep Learning",
+        "priority": "standard",
+        "statusBadge": "Computer Vision Pipeline",
+        "achievementBadge": None,
+        "team": None,
+        "technologies": ["Python", "PyTorch", "OpenCV", "NumPy", "Semantic Segmentation"],
+        "problem": "Off-road desert perception requires dense pixel-level classification across visually similar terrain textures rather than coarse bounding-box detection.",
+        "objective": "Build a reproducible end-to-end PyTorch segmentation training, evaluation, and visual prediction workflow on an organizer-provided synthetic desert dataset.",
+        "architecture": [
+            "Modular PyTorch pipeline: Custom Dataset ingestion -> Deterministic mask-to-class-index mapping -> Training/validation loops -> Per-class & mean IoU evaluator -> Prediction overlay visualizer.",
+        ],
+        "implementation": [
+            "Implemented a custom PyTorch Dataset class and OpenCV/NumPy preprocessing pipeline for ~2,857 RGB frames and masks at 540×960 resolution.",
+            "Built deterministic mask-to-class-index conversion, training and validation loops, and class-wise plus mean Intersection-over-Union (IoU) evaluation.",
+            "Created prediction inspection workflows rendering input frames, ground-truth masks, and predicted segmentation maps side by side.",
+        ],
+        "challenges": [
+            "Maintaining exact pixel-to-class index alignment across mask loading and resizing without introducing interpolation label corruption.",
+            "Evaluating minority terrain classes fairly where global pixel accuracy hides class imbalance.",
+        ],
+        "decisions": [
+            "Evaluated model outputs with class-wise IoU alongside mean IoU rather than relying on overall pixel accuracy.",
+            "Reported exact verified pipeline scope without publishing unverified benchmark figures while the repository remains private/local.",
+        ],
+        "results": "Completed end-to-end PyTorch training, class-wise/mean IoU evaluation, and qualitative visualization workflows across ~2,857 synthetic desert images (540×960).",
+        "implementedVsPlanned": None,
+        "repoUrl": None,
+        "repoNote": "Private / local academic pipeline — repository link pending public upload.",
+        "liveUrl": None,
+        "liveLabel": None,
+        "visualType": "desert-segmentation",
+        "screenshots": None,
+        "metricsHighlights": [
+            {"label": "Dataset Size", "value": "~2,857 Images"},
+            {"label": "Resolution", "value": "540 × 960 px"},
+            {"label": "Evaluation", "value": "Class & Mean IoU"},
+        ],
+    },
+    {
+        "id": "financial-spending",
+        "title": "Financial Spending Behaviour Predictor",
+        "shortTitle": "Financial Behaviour ML",
+        "tagline": "Controlled ML study on ~32,424 synthetic records comparing direct-feature target leakage (~98% accuracy) against realistic indirect-feature generalization (~51% accuracy).",
+        "category": "Machine Learning · Data Science",
+        "priority": "standard",
+        "statusBadge": "Scikit-learn Study",
+        "achievementBadge": None,
+        "team": None,
+        "technologies": ["Python", "Pandas", "NumPy", "Scikit-learn", "Decision Trees"],
+        "problem": "Training tabular classifiers on raw features directly used to derive ground-truth labels inflates validation accuracy while masking poor real-world generalization.",
+        "objective": "Demonstrate target data leakage quantitatively by building and comparing two Decision Tree pipelines on ~32,424 synthetic financial records.",
+        "architecture": [
+            "Dual-model Scikit-learn evaluation & CLI inference program: shared Pandas preprocessing/encoding -> Model 1 (16 features with direct income/expenses/savings) vs. Model 2 (12 indirect features).",
+        ],
+        "implementation": [
+            "Performed EDA, identifier column pruning, missing loan-type imputation, and categorical encoding across 32,424 records and 4 behavior classes (Saver, Balanced, Spender, OverSpender).",
+            "Engineered expense_ratio, savings_ratio, and debt_to_income_ratio features and built an interactive CLI predictor running both models side by side.",
+        ],
+        "challenges": [
+            "Keeping categorical encoding and feature ordering synchronized across two models expecting different feature subsets (16 vs. 12 features).",
+            "Diagnosing and documenting why ~98% accuracy was an artifact of target leakage rather than genuine predictive generalization.",
+        ],
+        "decisions": [
+            "Preserved both Model 1 (~98% accuracy, with leakage) and Model 2 (~51% accuracy, leakage-free) inside the CLI so users directly observe the accuracy-vs-realism trade-off.",
+        ],
+        "results": "Published open-source repository and VIT Bhopal CSA2001 project report documenting the ~98% vs. ~51% controlled ablation across 32,424 records.",
+        "implementedVsPlanned": None,
+        "repoUrl": "https://github.com/IronMan-47/Financial-Spending-Behaviour-Classifier",
+        "repoNote": None,
+        "liveUrl": None,
+        "liveLabel": None,
+        "visualType": "financial-ml",
+        "screenshots": None,
+        "metricsHighlights": [
+            {"label": "Records", "value": "32,424 Rows"},
+            {"label": "Model 1 (Leakage)", "value": "~98% Acc"},
+            {"label": "Model 2 (Realistic)", "value": "~51% Acc"},
+        ],
+    },
+]
+
+ACHIEVEMENTS = [
+    {
+        "id": "ieee-2026",
+        "title": "2nd Position — UI/UX Track",
+        "event": "IEEE Hackathon 2026",
+        "year": "2026",
+        "locationOrOrg": "VIT Bhopal",
+        "category": "Hackathon",
+        "highlight": "JARVIS — The Living Canvas",
+        "role": "Team Syntax Syndicate · State, Version Engine & Testing",
+        "accomplishment": "Built the structured-patch state foundation, DAG version graph with non-destructive rollback, human approval tokens, and test suite for a desktop AI canvas collaborator.",
+        "whyItMatters": "Demonstrates ability to translate human-AI safety and undoability requirements into deterministic architecture under hackathon constraints.",
+    },
+    {
+        "id": "smart-vit-2026",
+        "title": "Grand Finale Finalist",
+        "event": "Smart VIT Hackathon 2026",
+        "year": "2026",
+        "locationOrOrg": "VIT Bhopal · MedTech Track",
+        "category": "Hackathon",
+        "highlight": "HealthBridge AI",
+        "role": "Team The Mavericks · AI/ML Engineer (Intelligence Layer)",
+        "accomplishment": "Engineered the Gemini-embedding + ChromaDB RAG retrieval pipeline with distance-threshold filtering and pre/post clinical safety guardrails.",
+        "whyItMatters": "Shows applied RAG engineering focused on hallucination mitigation, explicit abstention, and safety-critical domain constraints.",
+    },
+    {
+        "id": "nasa-space-apps-2026",
+        "title": "Top 10 (9th of 22 Ranked Teams)",
+        "event": "NASA International Space Apps Challenge 2026",
+        "year": "2026",
+        "locationOrOrg": "Bhopal Local Event",
+        "category": "Competition",
+        "highlight": "Team The Mavericks",
+        "role": "Engineering Contributor",
+        "accomplishment": "Placed 9th among 22 ranked teams in the Bhopal regional edition of NASA’s 48-hour space data and engineering hackathon.",
+        "whyItMatters": "Reflects rapid problem framing, technical execution, and cross-functional teamwork against strict domain deadlines.",
+    },
+    {
+        "id": "gsoc-innovators-club",
+        "title": "Core Member — Finance Team",
+        "event": "GSoC Innovators Club",
+        "year": "2026",
+        "locationOrOrg": "VIT Bhopal",
+        "category": "Leadership",
+        "highlight": "Summer of Code Fest 2 (2026)",
+        "role": "Finance Team Core Member & Event Organizer",
+        "accomplishment": "Managed budgeting and operational coordination while helping organize Summer of Code Fest 2 (2026) for the campus developer community.",
+        "whyItMatters": "Signals ownership, operational reliability, and commitment to student open-source engineering communities beyond coursework.",
+    },
+]
