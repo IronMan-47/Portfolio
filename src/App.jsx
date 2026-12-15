@@ -13,9 +13,12 @@ import { ACHIEVEMENTS } from './data/achievements.js';
 import { EXPLORING_TOPICS, PROFILE } from './data/profile.js';
 import { FEATURED_PROJECTS } from './data/projects.js';
 import { SKILL_GROUPS } from './data/skills.js';
+import { useDisableInspect } from './hooks/useDisableInspect.js';
 import { fetchPortfolioSnapshot } from './services/api.js';
 
 export default function App() {
+  useDisableInspect();
+
   const [portfolioData, setPortfolioData] = useState({
     profile: PROFILE,
     exploring: EXPLORING_TOPICS,
