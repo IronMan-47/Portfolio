@@ -81,7 +81,7 @@ PROFILE = {
     "links": {
         "email": "aditprasad04@gmail.com",
         "github": "https://github.com/IronMan-47",
-        "linkedin": "https://www.linkedin.com/in/aadit-prasad-45525530a/",
+        "linkedin": "https://www.linkedin.com/in/adit-prasad-45525530a/",
         "leetcode": "https://leetcode.com/u/Adit_Prasad/",
         "codeforces": "https://codeforces.com/profile/aditprasad04",
         "resume": "/Adit_Prasad_Resume.pdf",
