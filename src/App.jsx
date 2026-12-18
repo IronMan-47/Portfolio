@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import { useEffect, useState } from 'react';
 import { About } from './components/About/About.jsx';
 import { Achievements } from './components/Achievements/Achievements.jsx';
@@ -67,6 +68,7 @@ export default function App() {
       </main>
 
       <Footer profile={portfolioData.profile} />
+      <Analytics />
     </div>
   );
 }
